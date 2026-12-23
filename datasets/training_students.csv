@@ -1,0 +1,9 @@
+student,track,hours,score,completed
+Lina,Python,12,85.0,True
+Omar,Data,20,92.0,True
+Sara,Python,15,,False
+Yazan,Data,18,76.0,True
+Noor,Python,10,88.0,True
+Ali,Data,22,95.0,True
+Maya,Python,16,81.0,False
+Rami,Data,14,79.0,False
