@@ -1,0 +1,9 @@
+order_id,product,category,price,qty,city
+101,Mouse,Tech,15,3,Amman
+105,Notebook,Office,4,12,Irbid
+110,Keyboard,Tech,35,2,Amman
+120,Pen,Office,2,20,Zarqa
+125,Headset,Tech,25,4,Irbid
+130,Folder,Office,5,8,Amman
+140,Webcam,Tech,35,1,Zarqa
+150,Marker,Office,3,10,Amman
