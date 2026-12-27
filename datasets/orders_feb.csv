@@ -1,0 +1,5 @@
+order_id,month,customer_id,product,category,city,price,qty
+125,Feb,C02,Headset,Tech,Irbid,25,4
+130,Feb,C04,Folder,Office,Amman,5,8
+140,Feb,C05,Webcam,Tech,Zarqa,35,1
+150,Feb,C04,Marker,Office,Amman,3,10
