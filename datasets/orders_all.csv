@@ -1,0 +1,9 @@
+order_id,month,customer_id,product,category,city,price,qty
+101,Jan,C01,Mouse,Tech,Amman,15,3
+105,Jan,C02,Notebook,Office,Irbid,4,12
+110,Jan,C01,Keyboard,Tech,Amman,35,2
+120,Jan,C03,Pen,Office,Zarqa,2,20
+125,Feb,C02,Headset,Tech,Irbid,25,4
+130,Feb,C04,Folder,Office,Amman,5,8
+140,Feb,C05,Webcam,Tech,Zarqa,35,1
+150,Feb,C04,Marker,Office,Amman,3,10
